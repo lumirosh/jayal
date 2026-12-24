@@ -4,49 +4,23 @@
 
 **Workflow needs a return path.**
 
-```text
-From:         management
-To:           everyone
-Subject:      Approved
-Return-Path:  <>
-```
-
-That last line is a real email header. Mail servers leave it empty on bounce messages, so they don't loop. It means: *if this fails, don't tell anyone.*
-
-Good rule for a bounce. Most companies send their yes that way.
+I'm Jayal. I work on the part where the answer comes back.
 
 ```text
-$ traceroute yes
+$ traceroute jayal
 
- 1  founder    "yes, ship it"       Monday
- 2  manager    "approved"           Monday
- 3  agent      "done"               0.4 ms
- 4  * * *
- 5  * * *
- 6  customer   "it never came"      Thursday
+ 1  servers       is it up?
+ 2  networks      who can reach it?
+ 3  access        who gets in?
+ 4  authority     who can say yes?
+ 5  return path   who hears back?
 ```
 
-Everyone passed it on. Every light was green.
+The first four get a budget. The fifth gets assumed.
 
-The work was in hops 4 and 5.
+Then software learned to say *done* by itself.
 
 > A yes that never comes back isn't trust. It's traffic.
-
-## Same yes, with a return path
-
-```text
- 1  founder    "yes, if there's no alert"     09:00
- 2  alert      opens                          09:15
- 3  agent      asks again. stops.             09:20
- 4  founder    looks. "now, yes."             09:55
- 5  agent      pays                           09:57
- 6  bank       "it arrived."
- 1  founder    hears it. next step opens.
-```
-
-Look at the last line. It's hop 1 again.
-
-Hops 1 to 5 run on your machine: [open-decision-receipt](https://github.com/lumirosh/open-decision-receipt), `python scripts/missing-decision-demo.py`. Hop 6 has to come from the bank. Never from the one who paid.
 
 ## I caught my own code doing it
 
@@ -56,9 +30,9 @@ My receipt engine wrote **confirmed**.
 
 Not because it had found the money. Because the code had reached the end.
 
-Now it writes **indeterminate**. The one who paid doesn't get to say it arrived. [The fix](https://github.com/lumirosh/open-decision-receipt/pull/19)
+Now it writes **indeterminate**. The one who paid doesn't get to say it arrived. [The fix](https://github.com/lumirosh/open-decision-receipt/pull/19) · [The engine](https://github.com/lumirosh/open-decision-receipt)
 
-## One question, other people's repos
+## Same question, other people's repos
 
 *The approval still counts. The answer is still no.*<br>
 [AuthZEN #787](https://github.com/openid/authzen/issues/787) · became candidate cases R8 and R8b
@@ -69,12 +43,6 @@ Now it writes **indeterminate**. The one who paid doesn't get to say it arrived.
 *The scan came back. Did the old yes come back with it?*<br>
 [OWASP AI Exchange #347](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/347) · open
 
-*Suspended. Active again. Nobody looked in between.*<br>
-[AP2 #386](https://github.com/google-agentic-commerce/AP2/issues/386) · open
-
-*"Nobody owns this yet" is an answer. A blank isn't.*<br>
-[SAFE #13](https://github.com/OpenSecureAIAlliance/wg-safe/issues/13) · open
-
 ## Bring me one yes
 
 One your business runs on.
@@ -82,9 +50,10 @@ One your business runs on.
 Who gave it? Why? Until when?<br>
 **Who hears about it when that changes?**
 
-I started with servers, networks and access for small teams. It was always plumbing. Now the pipe says *done* by itself.
+```text
+From:         Jayal Yadav, LumiRosh
+Subject:      Engineering trust
+Return-Path:  <jayal@lumirosh.com>
+```
 
-If you got stuck on the last question, that's where I work: [lumirosh.com](https://lumirosh.com)
-
-**Engineering trust.**<br>
-Jayal Yadav, LumiRosh
+Most approvals leave that last line empty. This one works. [lumirosh.com](https://lumirosh.com)
