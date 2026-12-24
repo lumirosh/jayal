@@ -158,6 +158,6 @@ And a second witness can be wrong too. The point was never a perfect record. It 
 - J. H. Saltzer, D. P. Reed and D. D. Clark, [End-to-End Arguments in System Design](https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.txt), ACM Transactions on Computer Systems, 1984
 - [Open Decision Receipt](https://github.com/lumirosh/open-decision-receipt), the reference code behind the payment example
 
-*The working paper Decision Receipts goes into how the record itself is built. This essay needs none of it.*
+*The paper [Decision Receipts](https://github.com/lumirosh/open-decision-receipt/blob/main/docs/decision-receipts.md) goes into how the record itself is built. This essay needs none of it.*
 
 *Jayal Yadav is a systems security architect and the founder of LumiRosh, an independent practice in Vadodara, India.*
