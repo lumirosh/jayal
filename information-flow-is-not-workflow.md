@@ -144,7 +144,7 @@ If you get stuck near the bottom, good. You have found the place where news stop
 
 ## Whose shoulders, and where this stops
 
-The loop belongs to Medina-Mora, Winograd, Flores and Flores. The argument that only the far end can confirm belongs to Saltzer, Reed and Clark. What I add is the practice: asking the questions in plain words, of one real approval, now that the worker can be software.
+The loop belongs to Medina-Mora, Winograd, Flores and Flores. The argument that only the far end can confirm belongs to Saltzer, Reed and Clark. What I add is the two joined, with one case you can run: an approval followed out and back, in questions anyone can ask and code that stops when the answer isn’t there. It matters more now that the worker can be software.
 
 This is a working method, not a study. I have used it on my own code and I am not claiming numbers from anyone else’s.
 

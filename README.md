@@ -4,7 +4,7 @@
 
 **Workflow needs a return path.**
 
-I'm Jayal. I work on the part where the answer comes back.
+I'm Jayal Yadav, founder and systems security architect at [LumiRosh](https://lumirosh.com). I work on the part where the answer comes back.
 
 ```text
 $ traceroute jayal
@@ -32,9 +32,12 @@ My receipt engine wrote **confirmed**.
 
 Not because it had found the money. Because the code had reached the end.
 
-Now it writes **indeterminate**. The one who paid doesn't get to say it arrived. [The fix](https://github.com/lumirosh/open-decision-receipt/pull/19) · [The engine](https://github.com/lumirosh/open-decision-receipt)
+Now it writes **indeterminate**. The one who paid doesn't get to say it arrived. [The fix](https://github.com/lumirosh/open-decision-receipt/pull/19) · [The paper](https://github.com/lumirosh/open-decision-receipt/blob/main/docs/decision-receipts.md) · [The engine](https://github.com/lumirosh/open-decision-receipt)
 
 ## Same question, other people's repos
+
+*The copy and its hash came in the same hand. What did the hash prove?*<br>
+[AP2 #386](https://github.com/google-agentic-commerce/AP2/issues/386) · now a proposed row in the January tests
 
 *The approval still counts. The answer is still no.*<br>
 [AuthZEN #787](https://github.com/openid/authzen/issues/787) · became candidate cases R8 and R8b
@@ -43,7 +46,7 @@ Now it writes **indeterminate**. The one who paid doesn't get to say it arrived.
 [agent-fault-check #9](https://github.com/evhu-dev/agent-fault-check/pull/9) · merged
 
 *The scan came back. Did the old yes come back with it?*<br>
-[OWASP AI Exchange #347](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/347) · open
+[OWASP AI Exchange #347](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/347) · credited in the open PR
 
 ## Bring me one yes
 
@@ -60,3 +63,5 @@ Return-Path:
 ```
 
 Most approvals leave that last line empty. This one works: [jayal@lumirosh.com](mailto:jayal@lumirosh.com) · [lumirosh.com](https://lumirosh.com)
+
+LumiRosh does two things: **Infrastructure Architecture** and **AI Authority Review**.
