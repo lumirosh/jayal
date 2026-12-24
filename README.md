@@ -9,11 +9,11 @@ I'm Jayal. I work on the part where the answer comes back.
 ```text
 $ traceroute jayal
 
- 1  servers       is it up?
- 2  networks      who can reach it?
- 3  access        who gets in?
- 4  authority     who can say yes?
- 5  return path   who hears back?
+1 servers      is it up?
+2 networks     who reaches it?
+3 access       who gets in?
+4 authority    who says yes?
+5 return path  who hears back?
 ```
 
 The first four get a budget. The fifth gets assumed.
@@ -53,9 +53,10 @@ Who gave it? Why? Until when?<br>
 **Who hears about it when that changes?**
 
 ```text
-From:         Jayal Yadav, LumiRosh
-Subject:      Engineering trust
-Return-Path:  <jayal@lumirosh.com>
+From: Jayal Yadav, LumiRosh
+Subject: Engineering trust
+Return-Path:
+  <jayal@lumirosh.com>
 ```
 
-Most approvals leave that last line empty. This one works. [lumirosh.com](https://lumirosh.com)
+Most approvals leave that last line empty. This one works: [jayal@lumirosh.com](mailto:jayal@lumirosh.com) · [lumirosh.com](https://lumirosh.com)
