@@ -22,6 +22,8 @@ Then software learned to say *done* by itself.
 
 > A yes that never comes back isn't trust. It's traffic.
 
+[The long version](./information-flow-is-not-workflow.md), or just [the done sheet](./done-sheet.md): one page, filled in before the work starts.
+
 ## I caught my own code doing it
 
 An agent sends a payment. The answer never comes back.
