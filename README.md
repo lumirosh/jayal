@@ -11,9 +11,9 @@ Subject:      Approved
 Return-Path:  <>
 ```
 
-That last line is a real email header. Left empty, it means: *if this fails, don't tell anyone.*
+That last line is a real email header. Mail servers leave it empty on bounce messages, so they don't loop. It means: *if this fails, don't tell anyone.*
 
-Most companies send their yes that way.
+Good rule for a bounce. Most companies send their yes that way.
 
 ```text
 $ traceroute yes
