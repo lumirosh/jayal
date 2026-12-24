@@ -62,6 +62,6 @@ Return-Path:
   <jayal@lumirosh.com>
 ```
 
-Most approvals leave that last line empty. This one works: [jayal@lumirosh.com](mailto:jayal@lumirosh.com) · [lumirosh.com](https://lumirosh.com)
+Most approvals leave that last line empty. This one works: [send a note through the form](https://lumirosh.com/contact) · [lumirosh.com](https://lumirosh.com)
 
 LumiRosh does two things: **Infrastructure Architecture** and **AI Authority Review**.
